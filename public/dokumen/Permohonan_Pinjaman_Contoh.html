@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permohonan Pinjaman - Contoh</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 210mm;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .document {
+            background-color: white;
+            padding: 40px;
+            margin: 20px auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .header p {
+            margin: 5px 0;
+            font-size: 12px;
+            color: #666;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section-title {
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ddd;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-label {
+            font-weight: bold;
+            font-size: 12px;
+            margin-bottom: 5px;
+            display: block;
+        }
+        .form-field {
+            border: 1px solid #999;
+            padding: 8px;
+            font-size: 12px;
+            min-height: 25px;
+            width: 100%;
+            box-sizing: border-box;
+            background-color: #fafafa;
+        }
+        .form-field.large {
+            min-height: 60px;
+        }
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+        .col {
+            flex: 1;
+        }
+        .signature-section {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            padding-top: 30px;
+        }
+        .signature-box {
+            text-align: center;
+            width: 30%;
+        }
+        .signature-line {
+            border-top: 1px solid #000;
+            width: 100%;
+            height: 40px;
+        }
+        .signature-label {
+            font-size: 11px;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+        .footer {
+            text-align: center;
+            font-size: 10px;
+            color: #999;
+            margin-top: 30px;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="document">
+        <div style="text-align: right; margin-bottom: 20px;">
+            <span class="badge">CONTOH PENGISIAN</span>
+        </div>
+
+        <div class="header">
+            <h1>PERMOHONAN PINJAMAN</h1>
+            <p>Koperasi Simpan Pinjam</p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">DATA PEMOHON</div>
+            
+            <div class="form-group">
+                <label class="form-label">Nama Lengkap:</label>
+                <div class="form-field">Budi Santoso</div>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <div class="form-group">
+                        <label class="form-label">Nomor HP:</label>
+                        <div class="form-field">08123456789</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                        <label class="form-label">No. WhatsApp:</label>
+                        <div class="form-field">08987654321</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Email:</label>
+                <div class="form-field">budi@example.com</div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Alamat:</label>
+                <div class="form-field large">Jl. Merdeka No. 10, Kelurahan Barat, Kota Bandung, Jawa Barat 40123</div>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <div class="form-group">
+                        <label class="form-label">Pekerjaan:</label>
+                        <div class="form-field">Wiraswasta</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                        <label class="form-label">Umur:</label>
+                        <div class="form-field">35 tahun</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">DATA PINJAMAN</div>
+            
+            <div class="row">
+                <div class="col">
+                    <div class="form-group">
+                        <label class="form-label">Jumlah Pinjaman (Rp):</label>
+                        <div class="form-field">5.000.000</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                        <label class="form-label">Gaji Bersih (Rp):</label>
+                        <div class="form-field">3.000.000</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Keperluan Pinjaman:</label>
+                <div class="form-field large">Modal untuk mengembangkan usaha perdagangan dan membeli peralatan produksi</div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Nama Penjamin:</label>
+                <div class="form-field">Andi Wijaya</div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Nomor Rekening Debitur:</label>
+                <div class="form-field">1234567890</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">PERNYATAAN</div>
+            <p style="font-size: 11px; line-height: 1.6; margin: 0;">
+                Saya menyatakan bahwa data-data di atas adalah benar dan sesuai dengan data pribadi saya. 
+                Saya bersedia bertanggung jawab atas kebenaran data tersebut dan siap menghadapi konsekuensi hukum jika ada data yang tidak sesuai.
+            </p>
+        </div>
+
+        <div class="signature-section">
+            <div class="signature-box">
+                <div class="signature-label">Pemohon</div>
+                <div class="signature-line"></div>
+                <div class="signature-label" style="margin-top: 20px;">Budi Santoso</div>
+            </div>
+            <div class="signature-box">
+                <div class="signature-label">Penjamin</div>
+                <div class="signature-line"></div>
+                <div class="signature-label" style="margin-top: 20px;">Andi Wijaya</div>
+            </div>
+            <div class="signature-box">
+                <div class="signature-label">Mengesahkan<br/>Admin KSP</div>
+                <div class="signature-line"></div>
+                <div class="signature-label" style="margin-top: 20px;">_____________</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Dokumen ini adalah bagian dari proses permohonan pinjaman di Koperasi Simpan Pinjam</p>
+            <p>Tanggal Cetak: 18 November 2025</p>
+        </div>
+    </div>
+</body>
+</html>
